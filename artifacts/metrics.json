@@ -1,0 +1,4 @@
+{
+  "test_accuracy": 0.8628125,
+  "classification_report": "              precision    recall  f1-score   support\n\n     sadness       0.90      0.94      0.92       946\n       anger       0.90      0.81      0.86       427\n        love       0.90      0.61      0.73       296\n    surprise       0.88      0.47      0.61       113\n        fear       0.86      0.76      0.81       397\n         joy       0.81      0.96      0.88      1021\n\n    accuracy                           0.86      3200\n   macro avg       0.88      0.76      0.80      3200\nweighted avg       0.87      0.86      0.86      3200\n"
+}
